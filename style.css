@@ -1,14 +1,10 @@
 
-  
- 
 body {
   margin: 0;
   padding: 0;
   background-color: #e6e9f0;
   font-family: Arial, sans-serif;
 }
-
- 
 .card {
   width: 450px;
   background-color: grey;
@@ -18,8 +14,6 @@ body {
   box-shadow: 0 10px 25px rgba(0,0,0,0.1);
   text-align: center;
 }
-
-
 .card img {
   width: 200px;
   height: 200px;
@@ -27,30 +21,21 @@ body {
  object-fit: cover;
  margin-bottom:-12px
 }
-
-
 .card h1 {
   font-size: 26px;
-  margin: 10px 0;
-  
+  margin: 10px 0; 
 }
-
-
 .card span {
   font-size: 16px;
   color: black;
   display: block;
   margin-bottom: -10px;
 }
-
-
 .card p {
   font-size: 15px;
   color: black;
   margin-bottom: 15px;
 }
-
-
 .card h2,
 .card h3 {
   margin-top: 20px;
@@ -70,8 +55,6 @@ table td {
   border: 3px solid black;
   font-size: 14px;
 }
-
-
 a {
   display: inline-block;
   margin: 10px 0;
@@ -81,8 +64,6 @@ a {
   padding: 8px 15px;
   border-radius: 6px;
 }
-
-
 input,
 textarea {
   width: 90%;
@@ -91,8 +72,6 @@ textarea {
   border-radius: 6px;
   border: 1px solid black;
 }
-
-
 button {
   background-color: black;
   color: white;
@@ -101,3 +80,4 @@ button {
   border-radius: 6px;
   cursor: pointer;
 }
+
